@@ -1,0 +1,10 @@
+# Development tools: linters, type checker and tests.
+# Install with `make dev` or `pip install -r requirements-dev.txt`.
+black>=24
+flake8>=7
+flake8-bugbear>=24
+flake8-docstrings>=1.7
+mypy>=1.10
+pylint>=3.2
+pytest>=8
+pytest-cov>=5
